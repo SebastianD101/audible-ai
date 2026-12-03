@@ -1,0 +1,32 @@
+{
+  "season": 2026,
+  "week": 13,
+  "version": "f33b5117062d",
+  "sha256": "f33b5117062d48b07e72bb824b3eea3c2d081e7c7637b2796bf9fd6020ad45cd",
+  "rows": 594,
+  "generated_at_utc": "2026-12-03T00:59:02+00:00",
+  "model": "lgbm",
+  "params": {
+    "objective": "regression",
+    "learning_rate": 0.021525131120688525,
+    "n_estimators": 600,
+    "num_leaves": 20,
+    "min_data_in_leaf": 118,
+    "feature_fraction": 0.6556647253236163,
+    "bagging_fraction": 0.6398144785243873,
+    "lambda_l2": 0.1628483951619897,
+    "tweedie_variance_power": 1.5
+  },
+  "params_sha256": "8152be823e2f174e4eb239eb5a5e95607d662fac8e4c5d4bcb28a937312e8aac",
+  "train_rows": 83427,
+  "git_commit": "4f2cf51ccefd700c2005b3af0f42acea02c742d7",
+  "features_manifest_sha256": "cba45e330ffeace87c78a30683d168d8f6869b3c521900a38865354eb69a3ae9",
+  "raw_manifest_sha256": {
+    "player_stats/manifest.json": "acfaedc5ff70d501fcac326aefc6059c4c9774d4a4b8649807b343cda25cdcee",
+    "schedules/manifest.json": "e9c13edafeee9a58bdb96ab4bef6f82015d5c0a782aaa700e78514e14a070a92",
+    "rosters_weekly/manifest.json": "92d7d5a9ae65441fe6f720364322a74e04f6ec75379cacc452e42e4b52f107e1",
+    "injuries/manifest.json": "1cdd54ee0a3d25737e17baa908e4d5288f064859a86ca465fb64c605834610db",
+    "snap_counts/manifest.json": "78bce091f847d3adc97a8a58976f5ab34e7df6bcc4a56f05ceea3c58e9c3b19f",
+    "players/manifest.json": "3876eb3300206ca1ce3fe498f60d470e93d2b1ee5e3d23386dd8e0db2ea03b6c"
+  }
+}
